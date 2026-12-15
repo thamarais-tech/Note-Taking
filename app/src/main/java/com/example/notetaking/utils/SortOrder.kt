@@ -1,4 +1,4 @@
-package com.example.notetaking
+package com.example.notetaking.utils
 
 enum class SortOrder {
     TITLE_ASC,

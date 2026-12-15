@@ -1,5 +1,9 @@
-package com.example.notetaking
+package com.example.notetaking.data.repository
 
+import com.example.notetaking.data.local.NoteDao
+import com.example.notetaking.data.model.Note
+import com.example.notetaking.data.model.NoteModel
+import com.example.notetaking.data.model.toDomain
 import jakarta.inject.Singleton
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map

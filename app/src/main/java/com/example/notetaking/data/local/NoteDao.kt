@@ -1,12 +1,12 @@
-package com.example.notetaking
+package com.example.notetaking.data.local
 
-import androidx.lifecycle.LiveData
 import androidx.room.Dao
 import androidx.room.Delete
 import androidx.room.Insert
 import androidx.room.Query
 import androidx.room.Transaction
 import androidx.room.Upsert
+import com.example.notetaking.data.model.NoteModel
 import kotlinx.coroutines.flow.Flow
 
 @Dao

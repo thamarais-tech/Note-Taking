@@ -1,6 +1,4 @@
-package com.example.notetaking
-
-import android.os.Parcelable
+package com.example.notetaking.data.model
 
 data class Note (
 

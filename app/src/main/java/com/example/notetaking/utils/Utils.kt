@@ -1,7 +1,9 @@
-package com.example.notetaking
+package com.example.notetaking.utils
 
 import android.content.Context
 import android.widget.Toast
+import java.text.SimpleDateFormat
+import java.util.Locale
 
 fun Context.showToast(msg : String){
     Toast.makeText(this,msg,Toast.LENGTH_SHORT).show()
@@ -9,7 +11,7 @@ fun Context.showToast(msg : String){
 
 fun parseNoteDateMillis(dateString: String): Long {
     return try {
-        val formatter = java.text.SimpleDateFormat("E, dd MMM yyyy, hh:mm a", java.util.Locale.getDefault())
+        val formatter = SimpleDateFormat("E, dd MMM yyyy, hh:mm a", Locale.getDefault())
         formatter.parse(dateString)?.time ?: 0L
     } catch (_: Exception) {
         0L

@@ -1,4 +1,4 @@
-package com.example.notetaking
+package com.example.notetaking.data.local
 
 import android.content.Context
 import android.content.SharedPreferences

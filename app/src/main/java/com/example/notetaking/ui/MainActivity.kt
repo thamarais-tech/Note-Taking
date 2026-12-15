@@ -11,12 +11,12 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import androidx.recyclerview.widget.LinearLayoutManager
-import com.example.notetaking.BaseActivity
-import com.example.notetaking.Note
-import com.example.notetaking.NoteViewModel
-import com.example.notetaking.NotesAdapter
+import com.example.notetaking.utils.BaseActivity
+import com.example.notetaking.data.model.Note
+import com.example.notetaking.data.viewmodel.NoteViewModel
+import com.example.notetaking.ui.adapter.NotesAdapter
 import com.example.notetaking.R
-import com.example.notetaking.SortOrder
+import com.example.notetaking.utils.SortOrder
 import com.example.notetaking.databinding.ActivityMainBinding
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import dagger.hilt.android.AndroidEntryPoint

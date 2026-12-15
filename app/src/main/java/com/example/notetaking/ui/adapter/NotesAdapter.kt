@@ -1,9 +1,10 @@
-package com.example.notetaking
+package com.example.notetaking.ui.adapter
 
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
+import com.example.notetaking.data.model.Note
 import com.example.notetaking.databinding.NoteItemBinding
 
 class NotesAdapter : RecyclerView.Adapter<NotesAdapter.ViewHolder>() {

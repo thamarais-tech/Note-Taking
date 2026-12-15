@@ -6,12 +6,12 @@ import android.os.Bundle
 import android.view.View
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import com.example.notetaking.BaseActivity
-import com.example.notetaking.NoteModel
-import com.example.notetaking.NoteViewModel
+import com.example.notetaking.utils.BaseActivity
+import com.example.notetaking.data.model.NoteModel
+import com.example.notetaking.data.viewmodel.NoteViewModel
 import com.example.notetaking.R
 import com.example.notetaking.databinding.ActivityNoteDetailsBinding
-import com.example.notetaking.showToast
+import com.example.notetaking.utils.showToast
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import dagger.hilt.android.AndroidEntryPoint
 import kotlin.properties.Delegates

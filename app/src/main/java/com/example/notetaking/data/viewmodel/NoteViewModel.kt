@@ -1,7 +1,13 @@
-package com.example.notetaking
+package com.example.notetaking.data.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.example.notetaking.data.model.Note
+import com.example.notetaking.data.model.NoteModel
+import com.example.notetaking.data.model.toEntity
+import com.example.notetaking.data.repository.NoteRepository
+import com.example.notetaking.utils.SortOrder
+import com.example.notetaking.utils.parseNoteDateMillis
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
